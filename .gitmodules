@@ -1,0 +1,3 @@
+[submodule "CNN-based-blood-cell-classifier"]
+	path = CNN-based-blood-cell-classifier
+	url = https://github.com/mhdz-mohammad/CNN-based-blood-cell-classifier.git
